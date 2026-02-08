@@ -30,6 +30,5 @@ Use this file for durable tool and integration context.
 
 ## Integration Slots (Fill In)
 
-- Discord dev channel ID: `<SET_ME>`
 - Calendar IDs: `<SET_ME>`
 - External API docs links: `<SET_ME>`
