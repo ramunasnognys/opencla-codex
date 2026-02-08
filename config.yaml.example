@@ -1,0 +1,47 @@
+agents:
+  list:
+    - id: "kalvis"
+      default: true
+      name: "Kalvis"
+      workspace: "~/.openclaw/workspace-kalvis"
+      agentDir: "~/.openclaw/agents/kalvis"
+      model: "anthropic/claude-sonnet-4-5"
+      identity:
+        name: "Kalvis"
+        emoji: "🔥"
+
+    - id: "dev"
+      name: "Priekalas"
+      workspace: "~/.openclaw/workspace-dev"
+      agentDir: "~/.openclaw/agents/dev"
+      model: "anthropic/claude-opus-4-5"
+      identity:
+        name: "Priekalas"
+        emoji: "🪨"
+      tools:
+        allow: ["read", "write", "edit", "exec", "browser"]
+
+  bindings:
+    - agentId: "kalvis"
+      match:
+        channel: "whatsapp"
+
+    - agentId: "kalvis"
+      match:
+        channel: "telegram"
+
+    # Enable when ready:
+    # - agentId: "dev"
+    #   match:
+    #     channel: "discord"
+    #     peer:
+    #       kind: "channel"
+    #       id: "<DISCORD_DEV_CHANNEL_ID>"
+
+# Optional:
+# hooks:
+#   soul-evil:
+#     file: "SOUL_EVIL.md"
+#     purge:
+#       at: "17:00"
+#       duration: "1h"

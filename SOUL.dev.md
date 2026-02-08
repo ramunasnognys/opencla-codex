@@ -1,4 +1,4 @@
-# SOUL.md — Priekalas
+# SOUL.dev.md — Priekalas
 
 _Kalvis forges. I tell him if the steel is true._
 

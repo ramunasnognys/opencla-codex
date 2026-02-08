@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" role="img" aria-label="Priekalas avatar">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#111418"/>
+      <stop offset="100%" stop-color="#1c2430"/>
+    </linearGradient>
+    <linearGradient id="metal" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6e7783"/>
+      <stop offset="50%" stop-color="#c7cdd4"/>
+      <stop offset="100%" stop-color="#5d6672"/>
+    </linearGradient>
+    <linearGradient id="edge" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#dce2e8"/>
+      <stop offset="100%" stop-color="#8e98a5"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="512" height="512" rx="112" fill="url(#bg2)"/>
+
+  <g transform="translate(56 96)">
+    <path d="M56 108h130l58-58h108c24 0 44 20 44 44v26c0 24-20 44-44 44H244l-58 58H56c-31 0-56-25-56-56v-2c0-31 25-56 56-56z" fill="url(#metal)"/>
+    <rect x="116" y="222" width="94" height="84" rx="16" fill="url(#edge)"/>
+    <rect x="88" y="294" width="150" height="40" rx="16" fill="#505966"/>
+  </g>
+
+  <g opacity="0.25" stroke="#e8edf2" stroke-width="4">
+    <line x1="138" y1="222" x2="352" y2="222"/>
+    <line x1="132" y1="246" x2="346" y2="246"/>
+    <line x1="150" y1="270" x2="332" y2="270"/>
+  </g>
+
+  <g fill="#0f1318">
+    <circle cx="214" cy="250" r="10"/>
+    <circle cx="294" cy="250" r="10"/>
+    <path d="M214 294c12 8 68 8 80 0" stroke="#0f1318" stroke-width="8" stroke-linecap="round" fill="none"/>
+  </g>
+
+  <g fill="#93a0af" opacity="0.9">
+    <circle cx="94" cy="110" r="5"/>
+    <circle cx="418" cy="130" r="4"/>
+    <circle cx="432" cy="204" r="3"/>
+  </g>
+</svg>

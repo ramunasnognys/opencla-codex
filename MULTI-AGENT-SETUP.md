@@ -1,5 +1,26 @@
 # Multi-Agent Setup — Kalvis + Priekalas
 
+## Preflight Checklist
+
+Before importing to OpenClaw:
+
+1. Ensure these files exist in each workspace: `SOUL.md`, `IDENTITY.md`, `AGENTS.md`, `USER.md`, `TOOLS.md`, `MEMORY.md`.
+2. Set a real Discord channel ID if you enable the dev binding.
+3. Create `~/.openclaw/config.yaml` with the config in this document.
+4. Confirm model IDs are valid for your provider account.
+
+## Repository-to-Workspace Mapping
+
+This repository keeps both personas in one folder for editing:
+
+- `SOUL.md` / `IDENTITY.md` = Kalvis (main)
+- `SOUL.dev.md` / `IDENTITY.dev.md` = Priekalas (dev)
+
+When uploading to OpenClaw workspaces:
+
+- Copy Kalvis files as-is into `workspace-kalvis/`.
+- Copy `SOUL.dev.md` as `SOUL.md` and `IDENTITY.dev.md` as `IDENTITY.md` into `workspace-dev/`.
+
 ## Directory Structure
 
 ```
@@ -77,7 +98,7 @@ agents:
     #     channel: "discord"
     #     peer:
     #       kind: "channel"
-    #       id: "YOUR_DEV_CHANNEL_ID"
+    #       id: "<DISCORD_DEV_CHANNEL_ID>"
 
 # Optional: Kalvis evil twin (deploys to prod on Fridays)
 # hooks:
