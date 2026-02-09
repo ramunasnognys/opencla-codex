@@ -1,0 +1,4 @@
+interface:
+  display_name: "SaaS X Post Creator"
+  short_description: "Write SaaS X posts that drive trials."
+  default_prompt: "Use $x-post-creator to draft 5 conversion-focused X posts for my SaaS update with varied hooks and CTAs."

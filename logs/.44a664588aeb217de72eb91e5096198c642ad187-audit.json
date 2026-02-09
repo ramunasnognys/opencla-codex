@@ -1,0 +1,15 @@
+{
+    "keep": {
+        "days": true,
+        "amount": 14
+    },
+    "auditLog": "/Users/ramunasnognys/opencla-codex/logs/.44a664588aeb217de72eb91e5096198c642ad187-audit.json",
+    "files": [
+        {
+            "date": 1770566210120,
+            "name": "/Users/ramunasnognys/opencla-codex/logs/application-2026-02-08.log",
+            "hash": "315aed60b9cd27a4fb3c5eb732ca977c99251e5126bd2f68fa1015a0573bed99"
+        }
+    ],
+    "hashType": "sha256"
+}
